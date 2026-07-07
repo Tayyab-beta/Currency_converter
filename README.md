@@ -3,7 +3,7 @@
 A real-time currency converter web app that fetches live exchange rates using an external API, with country flags for a clean visual experience.
 
 ## 🔗 Live Demo
-https://tayyab-beta.github.io/Currency-converter/
+https://tayyab-beta.github.io/Currency_converter/
 
 ## 🛠️ Built With
 - HTML5
