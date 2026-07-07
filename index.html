@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="new.css">
+    <title>Currency Converter</title>
+</head>
+
+<body>
+    <div class="currency_converter">
+        <div class="heading">
+            <h1>Currency Converter</h1>
+        </div>
+        <div class="amount">
+                <label for="amount">Enter Amount</label>
+                <input id="amount" type="text" inputmode="decimal" placeholder="Enter Your Amount" autocomplete="off">
+        </div>
+        <div class="from_to">
+            <div class="from">
+                <label for="from_input">From</label>
+                <div class="from_input">
+                    <img class="from_image" src="https://flagsapi.com/BE/flat/64.png">
+                    <select id="from_input">
+                    </select>
+                </div>
+            </div>
+            <div class="converter_icon">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+            <div class="to">
+                <label for="to_input">To</label>
+                <div class="to_input">
+                    <img class="to_image" src="https://flagsapi.com/BE/flat/64.png">
+                    <select id="to_input">
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="calculation_display">
+            <p>Answer</p>
+        </div>
+        <div class="calculation_button">
+            <button>Get Exchange Rate</button>
+        </div>
+    </div>
+</body>
+<script src="new.js"></script>
+
+</html>
